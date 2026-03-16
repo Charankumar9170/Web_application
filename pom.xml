@@ -32,7 +32,7 @@
 </dependencies>
 
 <build>
-<finalName>web-app</finalName>
+<finalName>web-apps</finalName>
 
 <plugins>
 <plugin>
