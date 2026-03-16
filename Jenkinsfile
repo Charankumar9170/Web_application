@@ -4,7 +4,7 @@ pipeline {
     stages {
         stage('Clone Code') {
             steps {
-                git branch: 'main', url: 'https://github.com/Charankumar9170/sample-web-app.git'
+                git branch: 'main', url: 'https://github.com/Charankumar9170/Web-application.git'
             }
         }
 
@@ -17,7 +17,7 @@ pipeline {
         stage('Deploy') {
             steps {
                 sh '''
-                    scp -i /var/lib/jenkins/app_kp.pem /var/lib/jenkins/workspace/web_app/target/web-app.war ubuntu@13.49.175.19:/var/lib/tomcat10/webapps/
+                    scp -i /var/lib/jenkins/app_kp.pem /var/lib/jenkins/workspace/web_appliaction/target/web-application.war ubuntu@51.20.6.155:/var/lib/tomcat10/webapps/
         '''
             }
         }
