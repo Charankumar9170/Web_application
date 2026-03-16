@@ -17,7 +17,7 @@ pipeline {
         stage('Deploy') {
             steps {
                 sh '''
-                    scp -i /var/lib/jenkins/app_kp.pem /var/lib/jenkins/workspace/web_appliaction/target/web-application.war ubuntu@51.20.6.155:/var/lib/tomcat10/webapps/
+                    scp -i /var/lib/jenkins/app_kp.pem /var/lib/jenkins/workspace/web_applicaiton/target/web-app.war ubuntu@51.20.6.155:/var/lib/tomcat10/webapps/
         '''
             }
         }
